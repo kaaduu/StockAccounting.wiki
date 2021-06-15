@@ -1,0 +1,1 @@
+Prihlaste se do weboveho Account Managementu a v menu Reports / Statements v sekci Third Party Downloads vybrat TradeLog (a exportovat nejlepe po kazdem mesici tj. vznikne 12 souboru) a kazdy se naimportuje zvlast
