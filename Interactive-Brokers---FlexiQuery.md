@@ -34,4 +34,4 @@ Vyberte export do CSV a použijte toto nastavení:
 
 - Tento formát obsahuje jednotlivé obchody (nedělá žádné seskupení).
 - Obsahuje datum vypořádání.
-- Neobsahuje informace o corporate aktivitách jako split, reverse split, merger.
+- Obsahuje corporate aktivity jako split, reverse split, merger (pokud je zapnutá sekce Corporate Actions).
